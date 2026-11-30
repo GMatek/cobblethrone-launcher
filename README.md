@@ -3,14 +3,13 @@
 Native Windows x64 launcher for [CobbleThrone](https://cobblethrone.com),
 prepared from launcher **0.2.4** for a separate public source repository.
 
-Autor: **Matheus Gierak**
-Kontakt publiczny autora: **[AUTHOR_PUBLIC_CONTACT]**
-Adres repozytorium: **[PUBLIC_REPOSITORY_URL]**
-Strona projektu: https://cobblethrone.com
+- Autor: **Matheus Gierak**
+- Kontakt publiczny autora: [profil GitHub GMatek](https://github.com/GMatek)
+- Adres repozytorium: [GMatek/cobblethrone-launcher](https://github.com/GMatek/cobblethrone-launcher)
+- Strona projektu: [cobblethrone.com](https://cobblethrone.com)
 
-Uzupełnij pozostałe pola kontaktu i adresu repozytorium przed publikacją.
-Ten katalog jest lokalną kopią do przeglądu, z osobnym pierwszym commitem
-i bez historii prywatnego projektu.
+To publiczna kopia źródeł launchera z osobną historią Git.
+Historia prywatnego projektu nie została przeniesiona.
 
 ## Co robi launcher
 
@@ -146,7 +145,6 @@ i przechowywać jego część prywatną poza źródłami.
 Własny kod launchera i skryptów: **MIT**, plik `LICENSE`.
 Zależności: `THIRD_PARTY_NOTICES.md`, `LICENSES/`, `third_party/rsrc/LICENSE.txt`.
 Logo, ikony i marka: **osobny zakres praw**, `branding/LICENSE.md`; nie MIT.
-Przed publikacją uzupełnij dane kontaktowe i potwierdź prawa do grafik.
 
 Informacje licencyjne są także wewnątrz samego EXE. Można je zapisać do pliku:
 
@@ -168,8 +166,8 @@ python3 audit_public.py
 Skan kontroluje także pliki wewnątrz ZIP-ów. Raport nie drukuje znalezionych
 wartości sekretów. Używa reguł dla kluczy, tokenów i prywatnych danych oraz
 kontroli nazw/ścieżek; nie daje matematycznej gwarancji wykrycia każdego sekretu.
-Kontrolę człowieka należy powtórzyć przed pierwszym pushem.
+Przegląd człowieka należy powtarzać przed publikacją zmian.
 
 `build/`, `dist/`, EXE, lokalne konta, konfiguracje, pliki środowiska i klucze
-prywatne są objęte `.gitignore`. Przygotowano lokalny pierwszy commit i zdalne
-repozytorium GitHub; publikacja oczekuje na skonfigurowanie uwierzytelnienia.
+prywatne są objęte `.gitignore`. Źródła są opublikowane w repozytorium GitHub
+wskazanym powyżej; skrypt budowania nie publikuje zmian ani artefaktów.

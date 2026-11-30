@@ -1,8 +1,9 @@
 # Lokalny przegląd publicznej kopii launchera
 
 Data: 2026-11-30. Punkt wyjścia: CobbleThrone Launcher 0.2.4.
-Status: przygotowane lokalnie do przeglądu; brak publikacji, podpisywania
-Windows i zmian w produkcyjnym kanale.
+Status: źródła opublikowane w repozytorium
+https://github.com/GMatek/cobblethrone-launcher . Brak podpisu Authenticode
+i zmian w produkcyjnym kanale.
 
 ## Zawartość i pochodzenie
 
@@ -13,8 +14,8 @@ Windows i zmian w produkcyjnym kanale.
 - Zachowano oryginalny publiczny klucz Ed25519. SHA-256 pliku:
   `ea75ae232195576cfeff6f031d7f5c5030934d1a7855d55e81878f0ee1616d23`.
 - Nie przeniesiono historii prywatnego projektu ani konfiguracji wdrożenia.
-  Przygotowano osobny pierwszy commit i adres zdalnego repozytorium GitHub;
-  publikacja oczekuje na skonfigurowanie uwierzytelnienia.
+  Opublikowano osobny pierwszy commit `bd7141f` na gałęzi `main` repozytorium
+  GitHub `GMatek/cobblethrone-launcher`.
 - Nie skopiowano serwera/pluginów/światów, kont, tokenów, `.env`, kluczy
   prywatnych, binariów moda RPG, Fabric API, Prism ani Minecrafta.
 
@@ -44,8 +45,8 @@ bez kopiowania jego kodu lub binariów do tej kopii.
 
 MIT własnego kodu zakłada prawa właściciela projektu do tego kodu.
 Autor własnego kodu w LICENSE/README: Matheus Gierak, zgodnie ze wskazaniem
-właściciela projektu. Przed publikacją należy uzupełnić kontakt i adres
-repozytorium. Logo/ikony nie zostały automatycznie objęte MIT;
+właściciela projektu. Publiczny kontakt: https://github.com/GMatek . Adres
+repozytorium podano w README. Logo/ikony nie zostały automatycznie objęte MIT;
 opisano je w `branding/LICENSE.md`. Ich prawa do publicznej dystrybucji
 wymagają przeglądu właściciela. Nie znaleziono tekstowych/EXIF metadanych w PNG
 ani PNG zawartych w ICO. To nie jest weryfikacja autorstwa grafik.
@@ -88,9 +89,9 @@ to publiczne informacje o autorach wymagane do zachowania przypisania.
 skanu: `AUDIT_REPORT.json`. Reguły nie gwarantują wykrycia każdego możliwego
 sekretu; przed pushem potrzebny jest również przegląd człowieka.
 
-## Przed ewentualną publikacją
+## Dalsze prace przed wydaniem produkcyjnym
 
-- Uzupełnić kontakt/repozytorium i ustalić prawa do grafik.
+- Ustalić prawa i warunki dalszej dystrybucji grafik.
 - Zdecydować o nowym wydaniu publicznego wariantu oraz zmianie podpisanego
   kanału. Zachowany produkcyjny kanał może zastąpić lokalny EXE obecną binarką
   produkcyjną, która nadal ma osadzoną paczkę. Nie zmieniano tego kanału.
@@ -98,4 +99,4 @@ sekretu; przed pushem potrzebny jest również przegląd człowieka.
   nadają podpisu Authenticode ani nie oznaczają akceptacji przez SignPath.
 - Powtórzyć build po zmianie autora/licencji i końcowy skan przed publikacją.
 
-Te punkty dotyczą publikacji, a nie możliwości lokalnego zbudowania źródeł.
+Te punkty dotyczą wydawania programu, a nie możliwości lokalnego zbudowania źródeł.

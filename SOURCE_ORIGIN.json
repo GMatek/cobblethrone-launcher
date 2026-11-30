@@ -1,0 +1,36 @@
+{
+  "source_version": "0.2.4",
+  "prepared_date": "2026-11-30",
+  "history_included": false,
+  "original_source_sha256": {
+    "accounts.go": "168a371eecf1701bed8fa480622e2dbf11ba99a9db0f61b54c3ea13a2f237ab3",
+    "branding_windows.go": "01bb26f33b7752f3896f69688d84eace0cd69c0462274885f6499ab2ec4ea9f9",
+    "bridge.go": "124ba5daeda53cfdd135394b85f6ef3f4ada9356d59f3f0f4573ca52d9d5201a",
+    "channel.go": "cf1ecc9e196c663034546bafa3eb1f8eb95cc8ea68024a6820479aec48e051df",
+    "install.go": "0171b037dca473baef08bb565023f451fb102565b25c5ec7bc266ccc279f9ec5",
+    "install_test.go": "96c4b39ed905b2576d294f17226e8002593fe119ac7091353fca8a2c9237114c",
+    "main_windows.go": "a7046059fc63e6032eb523615a05adfb5adaca845503721bfd462325ef9f6125",
+    "managed.go": "a10c4bdd81484cda9cd4b0e0304b69d7d5659e48974ee6014847c5d9557cb0a7",
+    "prism.go": "8ba0a97e119c4f0af96b521f070b65adb9b6e10b6c7cccec51a831d632df1079",
+    "runtime_ui_windows.go": "88df48e5431b19884c98c74c64459668a38c1d31dbf13a44fe5e0ebdfcfafb28",
+    "update.go": "fe5c1e51c612433e2dff5a8f4cdabdc048eb61f13a5d23c7dd308da01e91d020",
+    "update_windows.go": "a69d0fcd0064f45b81544a1f9079849df2cd82c933ecc4ef74b7cab7adad8e91",
+    "v2_test.go": "68f00e94d58e3c1c0daf35e6e1bbe112c35c0b8e2b358cd518ad3966abf9b85a",
+    "go.mod": "2213311accfe12dfb9db1a9cd3ae53f462c4169b07908891472638cbb70fa3c3",
+    "VERSION": "1725bfa6524c5265e7c171cf06568417d39b947fff49c242f03859479c82334b",
+    "branding.json": "ba4e055ad0bbe0bff3095267ec5dfad33c6af9b0fa26ee77cc5c1315c78fd697",
+    "branding/logo.png": "719d3cb1a5a062b03aca321c5b6f348272f73f2f3918ebf66715f80c5c085d99",
+    "branding/cobblethrone.ico": "d933cbbff80fae6371a865d748469bb63a6aa38e13f9e5d50d8c4776218307ae"
+  },
+  "public_key_sha256": "ea75ae232195576cfeff6f031d7f5c5030934d1a7855d55e81878f0ee1616d23",
+  "vendored_tool": {
+    "module": "github.com/akavel/rsrc",
+    "version": "v0.10.2",
+    "license": "MIT",
+    "excluded": [
+      "testdata",
+      "tests",
+      "repository history"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+# Generated build inputs, tests and Windows outputs
+/build/
+/dist/
+/resources_windows_amd64.syso
+__pycache__/
+*.py[cod]
+*.exe
+*.dll
+*.syso
+*.zip
+*.jar
+*.log
+
+# Local configuration, accounts and credentials
+.env
+.env.*
+*.secret
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+id_rsa*
+id_ed25519*
+launcher-config.json
+accounts.json
+accounts.properties
+channel-state.json
+.runtime/
+.tools/
+.aws/
+.ssh/
+.codex/
+.idea/
+.vscode/
+
+# Server/game data never belong in the launcher repository
+server/
+server-plugin/
+plugins/
+world/
+world_nether/
+world_the_end/
+saves/
+mods/
+*.mca
+*.nbt
+*.dat
+
+# bootstrap/public-key.txt is intentionally public and must be committed.

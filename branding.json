@@ -1,0 +1,9 @@
+{
+  "name": "cobblethrone",
+  "serverAddress": "cobblethrone.com:25565",
+  "backgroundColor": "#171b22",
+  "textColor": "#eee9de",
+  "accentColor": "#d8b46a",
+  "logo": "logo.png",
+  "background": ""
+}
